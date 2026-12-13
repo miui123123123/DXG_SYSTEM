@@ -1,6 +1,6 @@
 """
 EXE Analyzer - Complete binary analysis
-يستخرج كل شي من ملف exe
+     exe
 """
 import struct
 import hashlib

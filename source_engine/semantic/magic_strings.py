@@ -1,14 +1,14 @@
 """
 Magic Strings - Extract REAL function/class names from debug strings
-مستوحى من IDA Magic Strings (Joxean Koret)
+  IDA Magic Strings (Joxean Koret)
 
-بدل تخمين الأسماء، يستخرجها من:
+    :
 1. Source file paths (foo.cpp, bar.h)
 2. Function name candidates in strings
 3. Class names from RTTI
 4. NLTK-filtered meaningful tokens
 
-ثم يربطها بالـ functions عبر XRefs.
+   functions  XRefs.
 """
 import re
 import os

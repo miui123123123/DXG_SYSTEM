@@ -1,6 +1,6 @@
 """
 Main Hunter - Locates main(), RTTL, and reconstructs source
-المبتكر: يلقى نقطة البداية ويدخل في تحليل عميق
+:       
 """
 import re
 import struct

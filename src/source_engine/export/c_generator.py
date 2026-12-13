@@ -1,6 +1,6 @@
 """
 C Generator - Generate readable C source from analysis
-المولّد النهائي الذي يجمع كل التحليلات
+     
 """
 from pathlib import Path
 from typing import Dict, List

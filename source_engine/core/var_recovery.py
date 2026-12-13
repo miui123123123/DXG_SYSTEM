@@ -1,6 +1,6 @@
 """
 Variable Recovery - Recover local variables and their scopes
-يستعيد المتغيرات المحلية من stack frames
+    stack frames
 """
 import re
 from collections import defaultdict

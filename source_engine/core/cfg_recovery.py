@@ -1,6 +1,6 @@
 """
 CFG Recovery - Control Flow Graph Reconstruction
-يبني رسم بياني للتحكم من assembly
+     assembly
 """
 from collections import defaultdict
 from dataclasses import dataclass, field

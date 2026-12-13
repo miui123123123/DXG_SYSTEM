@@ -177,7 +177,7 @@ else:
             print(f"  0x{ref:x}  in {idc.get_func_name(ref)}")
 ''',
 
-    "Analyze Strings": "r"
+    "Analyze Strings": '''r"""
 Analyze strings and find patterns
 """
 import re
@@ -189,16 +189,35 @@ strings.setup(strtypes=[0], minlen=6)
 
 # Patterns
 patterns = {
-    "URLs": rrrr"https://example\.com",
+    "URLs": r"https?://[^\s]+",
     "Emails": r"[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}",
     "IPs": r"\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}",
-    "Paths": r"[A-Z]:\\\\[^\s]+",
+    "Paths": r"[A-Z]:\\[^\s]+",
     "Config": r"\.(ini|cfg|conf|json|xml)",
 }
 
 found = {k: [] for k in patterns}
 
-pass # Code removed due to syntax error
+for s in strings:
+    text = str(s)
+    for name, pattern in patterns.items():
+        if re.search(pattern, text, re.IGNORECASE):
+            found[name].append((s.ea, text[:100]))
+
+print("Pattern Analysis:")
+for name, items in found.items():
+    print(f"\\n{name}: {len(items)} found")
+    for ea, text in items[:5]:
+        print(f"  0x{ea:x}  {text}")
+''',
+
+    "Export to JSON": '''"""
+Export analysis to JSON file
+"""
+import json
+import idc
+import idautils
+from pathlib import Path
 
 output = {
     "functions": [],

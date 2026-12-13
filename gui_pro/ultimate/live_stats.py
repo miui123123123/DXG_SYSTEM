@@ -82,7 +82,7 @@ class LiveStats:
 
 
 # ============================================
-# 9. ANTI-PROTECTION — يكشف أنواع الحماية
+# 9. ANTI-PROTECTION —   
 # ============================================
 class AntiProtection:
     """Detect and analyze protections"""

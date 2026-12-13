@@ -1,6 +1,6 @@
 """
 SSA Transform - Static Single Assignment
-يحول المتغيرات لصيغة SSA (كل متغير يُعرَّف مرة واحدة)
+   SSA (    )
 """
 from collections import defaultdict
 from dataclasses import dataclass, field

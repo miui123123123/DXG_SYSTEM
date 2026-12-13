@@ -1,6 +1,6 @@
 """
 Iterative Optimizer - Multi-pass refinement
-يحسّن الكود بشكل تكراري عدة مرات
+     
 """
 from typing import List
 

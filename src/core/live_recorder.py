@@ -14,9 +14,9 @@ from utils.paths import DXG_ROOT
 
 class LiveRecorder:
     """
-    يسجل بشكل مستمر:
+      :
     - Frida events (calls, clicks, api)
-    - Memory snapshots كل N ثواني
+    - Memory snapshots  N 
     - Statistics
     - Timeline
     """

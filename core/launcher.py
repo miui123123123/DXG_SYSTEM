@@ -1,5 +1,5 @@
 """
-Game Launcher - يفتح اللعبة ويربط DXG فيها تلقائياً
+Game Launcher -    DXG  
 """
 import os
 import subprocess

@@ -27,7 +27,7 @@ class BreakpointType(Enum):
     SOFTWARE = "software"   # 0xCC
     HARDWARE = "hardware"   # DR0-DR3
     MEMORY = "memory"       # Guard pages
-    CONDITIONAL = "cond"    # با شرط
+    CONDITIONAL = "cond"    #  
 
 
 class Debugger:

@@ -46,7 +46,7 @@ class AutoRecorder:
         candidates = [
             Path.home() / "Desktop",
             Path.home() / "OneDrive" / "Desktop",
-            Path.home() / "سطح المكتب",
+            Path.home() / " ",
         ]
         for c in candidates:
             if c.exists():

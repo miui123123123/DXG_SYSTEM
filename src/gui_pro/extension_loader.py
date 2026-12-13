@@ -1,6 +1,6 @@
 """
 Multi-Source Extension Loader
-يدعم: DXG native, IDA Pro 9.4, Ghidra, Binary Ninja, Cutter
+: DXG native, IDA Pro 9.4, Ghidra, Binary Ninja, Cutter
 """
 import sys
 import io

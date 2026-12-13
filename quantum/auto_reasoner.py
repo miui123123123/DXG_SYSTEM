@@ -1,6 +1,6 @@
 """
 Auto Reasoner - Suggests actions based on analysis
-"أنت تستخدم vkey 0x20 كثير، الجرب تعمل breakpoint على FUNC_401000"
+"  vkey 0x20    breakpoint  FUNC_401000"
 """
 from collections import Counter
 
@@ -32,8 +32,8 @@ class AutoReasoner:
                 "type": "breakpoint",
                 "priority": "high",
                 "target": name,
-                "reason": f"الدالة الأكثر استخداماً (heat={score:.1f})",
-                "action": f"ضع breakpoint على {name}",
+                "reason": f"   (heat={score:.1f})",
+                "action": f" breakpoint  {name}",
             })
 
     def _suggest_from_relations(self):
@@ -48,8 +48,8 @@ class AutoReasoner:
                     "type": "hook",
                     "priority": "high",
                     "target": func,
-                    "reason": f"عند الضغط على vkey {vkey}، تُستدعى {func}",
-                    "action": f"ضع hook على {func} لتتبع كل ضغطة",
+                    "reason": f"   vkey {vkey}  {func}",
+                    "action": f" hook  {func}   ",
                 })
 
     def _suggest_from_predictions(self):
@@ -65,16 +65,16 @@ class AutoReasoner:
                         "type": "investigate",
                         "priority": "high",
                         "target": func,
-                        "reason": f"يبدو أنها دالة تشفير",
-                        "action": f"افحص {func} بـ hex viewer",
+                        "reason": f"   ",
+                        "action": f" {func}  hex viewer",
                     })
                 elif "network" in role:
                     self.suggestions.append({
                         "type": "investigate",
                         "priority": "medium",
                         "target": func,
-                        "reason": f"يبدو أنها دالة شبكة",
-                        "action": f"افحص {func}",
+                        "reason": f"   ",
+                        "action": f" {func}",
                     })
 
     def _suggest_from_anomalies(self):
@@ -84,7 +84,7 @@ class AutoReasoner:
                 "priority": a.get("priority", "medium"),
                 "target": a.get("target", "?"),
                 "reason": a.get("reason", "anomaly detected"),
-                "action": a.get("action", "افحص"),
+                "action": a.get("action", ""),
             })
 
     def _suggest_from_patterns(self):
@@ -96,8 +96,8 @@ class AutoReasoner:
                     "type": "focus",
                     "priority": "high",
                     "target": api,
-                    "reason": f"استُدعيت {count} مرة (تشفير)",
-                    "action": f"ضع hook على {api} لرؤية المفاتيح",
+                    "reason": f" {count}  ()",
+                    "action": f" hook  {api}  ",
                 })
 
     def top_suggestions(self, n=10):

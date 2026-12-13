@@ -132,8 +132,8 @@ class SettingsDialog(QDialog):
 
         # Language
         self.language_combo = QComboBox()
-        self.language_combo.addItems(["English", "العربية", "Français", "Deutsch"])
-        idx = {"en": 0, "ar": 1, "fr": 2, "de": 3}.get(self.settings.get("language", "en"), 0)
+        self.language_combo.addItems(["English", "Français", "Deutsch"])
+        idx = {"en": 0, "fr": 1, "de": 2}.get(self.settings.get("language", "en"), 0)
         self.language_combo.setCurrentIndex(idx)
         layout.addRow("Language:", self.language_combo)
 
@@ -401,7 +401,7 @@ class SettingsDialog(QDialog):
 
     def _save(self):
         # Collect settings
-        self.settings["language"] = ["en", "ar", "fr", "de"][self.language_combo.currentIndex()]
+        self.settings["language"] = ["en", "fr", "de"][self.language_combo.currentIndex()]
         self.settings["auto_save"] = self.auto_save_check.isChecked()
         self.settings["auto_save_interval"] = self.auto_save_spin.value()
         self.settings["theme"] = ["ida_dark", "ida_light", "matrix", "cyberpunk"][self.theme_combo.currentIndex()]

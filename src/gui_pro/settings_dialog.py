@@ -132,7 +132,7 @@ class SettingsDialog(QDialog):
 
         # Language
         self.language_combo = QComboBox()
-        self.language_combo.addItems(["English", "العربية", "Français", "Deutsch"])
+        self.language_combo.addItems(["English", "", "Français", "Deutsch"])
         idx = {"en": 0, "ar": 1, "fr": 2, "de": 3}.get(self.settings.get("language", "en"), 0)
         self.language_combo.setCurrentIndex(idx)
         layout.addRow("Language:", self.language_combo)

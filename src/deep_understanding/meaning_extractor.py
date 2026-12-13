@@ -1,14 +1,14 @@
 """
-Meaning Extractor - يستخرج معنى الدوال من كل المصادر
+Meaning Extractor -      
 
-يجمع:
-- السلوك (behavior)
+:
+-  (behavior)
 - API calls (api_correlator)
 - Strings (traced)
 - Call graph (who calls whom)
 - Memory patterns
 
-ثم يولّد اسم ومعنى دقيق
+    
 """
 import re
 from collections import Counter

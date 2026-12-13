@@ -1,6 +1,6 @@
 """
 GameReaper DXG v10 - IDA Pro-Style Interface
-المميزة: Command Bar + Split Views + Live Navigation
+: Command Bar + Split Views + Live Navigation
 """
 import os
 import sys
@@ -265,7 +265,7 @@ class IDAUI:
                 ("B7", "💾 Signature DB"),
             ]),
             ("🧠 DEEP UNDERSTANDING (v19)", [
-                ("C0", "🎯 Full Deep Analysis (كل شي)"),
+                ("C0", "🎯 Full Deep Analysis ( )"),
                 ("C1", "🔄 Behavior Tracer"),
                 ("C2", "🔗 API Correlator"),
                 ("C3", "🎨 Meaning Extractor"),

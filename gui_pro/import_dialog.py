@@ -51,8 +51,8 @@ class ImportDialog(QDialog):
 
         # Info
         info = QLabel(
-            "استيراد Extensions من IDA Pro 9.4, Ghidra, Binary Ninja, Cutter.\n"
-            "يتم توفير API شيم للأدوات الخارجية حتى تعمل السكربتات."
+            " Extensions  IDA Pro 9.4, Ghidra, Binary Ninja, Cutter.\n"
+            "  API      ."
         )
         info.setStyleSheet(
             "background-color: #1e3a1e; color: #dcdcaa; "
@@ -117,9 +117,9 @@ class ImportDialog(QDialog):
 
         # Info
         info = QLabel(
-            f"استيراد Extensions من {display_name}\n"
-            f"الصيغ المدعومة: {extensions}\n\n"
-            f"المسار: app/extensions/{source_name}/"
+            f" Extensions  {display_name}\n"
+            f" : {extensions}\n\n"
+            f": app/extensions/{source_name}/"
         )
         info.setStyleSheet("color: #858585; padding: 5px;")
         info.setWordWrap(True)
@@ -184,8 +184,8 @@ class ImportDialog(QDialog):
         layout.setContentsMargins(10, 10, 10, 10)
 
         info = QLabel(
-            "استيراد Extension من أي مصدر\n"
-            "يتم فحص الكود وتشغيله مع API shim المناسب."
+            " Extension   \n"
+            "     API shim ."
         )
         info.setStyleSheet("color: #858585; padding: 5px;")
         info.setWordWrap(True)

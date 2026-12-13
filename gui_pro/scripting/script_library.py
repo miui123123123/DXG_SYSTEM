@@ -189,10 +189,10 @@ strings.setup(strtypes=[0], minlen=6)
 
 # Patterns
 patterns = {
-    "URLs": rrr"https?://[^\s]+",
+    "URLs": r"https?://[^\s]+",
     "Emails": r"[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}",
     "IPs": r"\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}",
-    "Paths": r"[A-Z]:\\\\[^\s]+",
+    "Paths": r"[A-Z]:\\[^\s]+",
     "Config": r"\.(ini|cfg|conf|json|xml)",
 }
 

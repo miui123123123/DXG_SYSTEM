@@ -1,6 +1,6 @@
 """
 DFG Recovery - Data Flow Graph
-يبني رسم بياني لتدفق البيانات
+    
 """
 from collections import defaultdict
 from dataclasses import dataclass, field

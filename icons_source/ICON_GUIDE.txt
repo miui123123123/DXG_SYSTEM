@@ -2,35 +2,35 @@
   DXG Icon Guide
 ═══════════════════════════════════════════════════════════
 
-حجم الأيقونة المطلوب:
-  • PNG:  256×256 px  (رئيسي)
+  :
+  • PNG:  256×256 px  ()
   • PNG:  128×128 px
   • PNG:  64×64 px
   • PNG:  32×32 px
   • PNG:  16×16 px
 
-  • ICO:  يحتوي كل الأحجام أعلاه
+  • ICO:     
 
-الألوان الموصى بها:
-  • الخلفية: #1e1e1e أو شفاف
-  • الشكل الرئيسي: #4ec9b0 (Cyan)
-  • اللمسة الثانية: #007acc (Blue)
-  • التفاصيل: #dcdcaa (Yellow)
+  :
+  • : #1e1e1e  
+  •  : #4ec9b0 (Cyan)
+  •  : #007acc (Blue)
+  • : #dcdcaa (Yellow)
 
-الأنماط:
-  • نمط IDA: أيقونة بسيطة + رمز واضح
-  • نص "DXG" + رمز (قلب، درع، عين، إلخ)
+:
+  •  IDA:   +  
+  •  "DXG" +  (   )
 
-اسم الملف:
-  DXG.ico    ← لـ PyInstaller
-  DXG.png    ← للاستخدام العام
+ :
+  DXG.ico    ←  PyInstaller
+  DXG.png    ←  
 
-مكان وضعها:
+ :
   /storage/emulated/0/Download/DXG/icons_source/DXG.ico
   /storage/emulated/0/Download/DXG/icons_source/DXG.png
 
-كيفية الاستخدام:
-  1. ضع DXG.ico في المجلد
-  2. build_exe.bat سيستخدمه تلقائياً
-  3. أو أضف: --icon=DXG.ico
+ :
+  1.  DXG.ico  
+  2. build_exe.bat  
+  3.  : --icon=DXG.ico
 ═══════════════════════════════════════════════════════════

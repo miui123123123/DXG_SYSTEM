@@ -1,13 +1,13 @@
 """
-Source Mapper - يربط الـ source الحقيقي بالـ binary
+Source Mapper -   source   binary
 
-عندما يكون لديك:
+  :
 - PDB file
 - Debug info
 - RTTI info
 - Symbol tables
 
-يتم ربط الـ binary بأسماء حقيقية
+   binary  
 """
 import re
 import json

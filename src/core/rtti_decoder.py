@@ -1,6 +1,6 @@
 """
 RTTI Decoder - Extracts C++ class names from vftables
-يعتمد على تقنية Binary Ninja Itanium C++ ABI
+   Binary Ninja Itanium C++ ABI
 """
 import struct
 from pathlib import Path

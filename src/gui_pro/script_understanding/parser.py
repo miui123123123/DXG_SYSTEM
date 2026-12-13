@@ -206,17 +206,17 @@ class ScriptParser:
     def _describe_intent(self, intent: str) -> str:
         """Describe intent in Arabic + English"""
         descriptions = {
-            "extract_strings": "استخراج كل النصوص من الذاكرة",
-            "list_functions": "عرض كل الدوال",
-            "rename_function": "تسمية الدوال",
-            "patch_memory": "تعديل الذاكرة (patch)",
-            "dump_memory": "تفريغ منطقة من الذاكرة",
-            "find_xrefs": "إيجاد المراجع (XRefs)",
-            "disassemble": "تفكيك الكود",
-            "decompile": "إعادة بناء الكود",
-            "search_pattern": "البحث عن نمط",
-            "export_data": "تصدير البيانات",
-            "analyze": "تحليل عام",
+            "extract_strings": "    ",
+            "list_functions": "  ",
+            "rename_function": " ",
+            "patch_memory": "  (patch)",
+            "dump_memory": "   ",
+            "find_xrefs": "  (XRefs)",
+            "disassemble": " ",
+            "decompile": "  ",
+            "search_pattern": "  ",
+            "export_data": " ",
+            "analyze": " ",
         }
         return descriptions.get(intent, intent)
 

@@ -1,6 +1,6 @@
 """
 AST Builder - Builds Abstract Syntax Tree from CFG
-يحول CFG إلى شجرة برمجية
+ CFG   
 """
 from dataclasses import dataclass, field
 from typing import List, Optional, Dict, Any

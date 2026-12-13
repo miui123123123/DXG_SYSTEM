@@ -47,7 +47,7 @@ class DesktopExporter:
         candidates = [
             Path.home() / "Desktop",
             Path.home() / "OneDrive" / "Desktop",
-            Path.home() / "سطح المكتب",
+            Path.home() / " ",
             Path(os.environ.get("USERPROFILE", "")) / "Desktop",
             Path(os.environ.get("USERPROFILE", "")) / "OneDrive" / "Desktop",
         ]

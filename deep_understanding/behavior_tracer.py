@@ -1,17 +1,17 @@
 """
-Behavior Tracer - يتابع ما تفعله كل دالة أثناء عمل اللعبة
+Behavior Tracer -        
 
-الفرق عن decompiler عادي:
-- Decompiler: يعرض assembly (static)
-- Behavior Tracer: يعرض ما فعلته فعلياً (dynamic)
+  decompiler :
+- Decompiler:  assembly (static)
+- Behavior Tracer:     (dynamic)
 
-مثال:
+:
   Decompiler: FUN_401000(arg1, arg2)
-  Behavior: FUN_401000() → استُدعيت 234 مرة
-           → قرأت 12 string
-           → كتبت 8 with values
-           → نادت VirtualAlloc(0x1000)
-           → أرجع 1,234,567
+  Behavior: FUN_401000() →  234 
+           →  12 string
+           →  8 with values
+           →  VirtualAlloc(0x1000)
+           →  1,234,567
 """
 import time
 from collections import defaultdict, deque

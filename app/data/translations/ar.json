@@ -1,14 +1,14 @@
 {
   "app_name": "GameReaper DXG",
-  "menu_file": "ملف", "menu_edit": "تحرير", "menu_analysis": "تحليل",
-  "menu_frida": "فريدا", "menu_decompiler": "المفكك", "menu_tools": "أدوات",
-  "menu_quantum": "الكم", "menu_view": "عرض", "menu_help": "مساعدة",
-  "action_pick": "اختر عملية", "action_launch": "شغّل لعبة",
-  "action_attach": "اربط بـ PID", "action_save": "احفظ الجلسة",
-  "action_export": "صدّر التقرير", "action_exit": "خروج",
-  "panel_functions": "الدوال", "panel_disasm": "التفكيك",
-  "panel_hex": "عرض Hex", "panel_decompiled": "المفكوك",
-  "panel_strings": "النصوص", "panel_symbols": "الرموز",
-  "status_ready": "جاهز", "status_no_target": "لا هدف",
-  "status_attached": "مربوط", "status_launched": "مشغل"
+  "menu_file": "File", "menu_edit": "Edit", "menu_analysis": "Analysis",
+  "menu_frida": "Frida", "menu_decompiler": "Decompiler", "menu_tools": "Tools",
+  "menu_quantum": "Quantum", "menu_view": "View", "menu_help": "Help",
+  "action_pick": "Pick Process", "action_launch": "Launch Game",
+  "action_attach": "Attach by PID", "action_save": "Save Session",
+  "action_export": "Export Report", "action_exit": "Exit",
+  "panel_functions": "Functions", "panel_disasm": "Disassembly",
+  "panel_hex": "Hex View", "panel_decompiled": "Decompiled",
+  "panel_strings": "Strings", "panel_symbols": "Symbols",
+  "status_ready": "Ready", "status_no_target": "No target",
+  "status_attached": "Attached", "status_launched": "Launched"
 }

@@ -1,5 +1,5 @@
 """
-Trace Analyzer - يحلل traces لتوليد source map
+Trace Analyzer -  traces  source map
 
 Input: sequences of calls (Frida traces)
 Output: pseudo-source code with semantic names

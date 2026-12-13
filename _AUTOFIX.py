@@ -1,5 +1,5 @@
 """
-DXG AutoFix - يُصلح main_window.py تلقائياً
+DXG AutoFix -  main_window.py 
 """
 import sys
 from pathlib import Path

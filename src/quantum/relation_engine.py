@@ -1,6 +1,6 @@
 """
 Relation Engine - Finds causal relationships between events
-"عندما يضغط الزر X، يحصل Y"
+"   X  Y"
 """
 import time
 from collections import defaultdict

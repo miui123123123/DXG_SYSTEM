@@ -1,13 +1,13 @@
 """
-Live Semantic - يبني دلالات اللعبة أثناء عملها
+Live Semantic -     
 
-يجمع:
+:
 - Frida events
 - Memory watch
 - API correlations
 - User clicks
 
-→ يولّد "خريطة معنى" للعبة
+→  " " 
 """
 from collections import defaultdict
 import time

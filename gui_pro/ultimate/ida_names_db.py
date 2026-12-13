@@ -128,7 +128,7 @@ class IDANamesDB:
 
 
 # ============================================
-# 7. AUTO NAMER — تسمية تلقائية ذكية
+# 7. AUTO NAMER —   
 # ============================================
 class AutoNamer:
     """Automatically name functions"""

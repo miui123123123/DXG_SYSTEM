@@ -1,11 +1,11 @@
 """
-API Correlator - يربط API calls بالمعنى الحقيقي
+API Correlator -  API calls  
 
-مثال:
+:
 - FUN_401000 calls CreateFileA
 - FUN_401000 calls ReadFile
 - FUN_401000 reads string "config.ini"
-→ نستنتج: FUN_401000 = LoadConfig()
+→ : FUN_401000 = LoadConfig()
 """
 import re
 from collections import defaultdict
