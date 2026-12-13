@@ -1,0 +1,10 @@
+{
+    "current": "ida_dark",
+    "custom_themes": {},
+    "fonts": {
+        "ui": "Segoe UI",
+        "code": "Consolas",
+        "size_ui": 10,
+        "size_code": 10
+    }
+}

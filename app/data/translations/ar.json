@@ -1,0 +1,14 @@
+{
+  "app_name": "GameReaper DXG",
+  "menu_file": "ملف", "menu_edit": "تحرير", "menu_analysis": "تحليل",
+  "menu_frida": "فريدا", "menu_decompiler": "المفكك", "menu_tools": "أدوات",
+  "menu_quantum": "الكم", "menu_view": "عرض", "menu_help": "مساعدة",
+  "action_pick": "اختر عملية", "action_launch": "شغّل لعبة",
+  "action_attach": "اربط بـ PID", "action_save": "احفظ الجلسة",
+  "action_export": "صدّر التقرير", "action_exit": "خروج",
+  "panel_functions": "الدوال", "panel_disasm": "التفكيك",
+  "panel_hex": "عرض Hex", "panel_decompiled": "المفكوك",
+  "panel_strings": "النصوص", "panel_symbols": "الرموز",
+  "status_ready": "جاهز", "status_no_target": "لا هدف",
+  "status_attached": "مربوط", "status_launched": "مشغل"
+}

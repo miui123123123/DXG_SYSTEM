@@ -1,0 +1,10 @@
+{
+  "signatures": [
+    {"name": "MSVC_main", "pattern": "48 89 4C 24 08", "desc": "MSVC main startup"},
+    {"name": "GCC_main", "pattern": "48 8D 3D ?? ?? ?? ?? E8", "desc": "GCC main"},
+    {"name": "PEB_access", "pattern": "64 48 8B 04 25 60 00 00 00", "desc": "PEB access"},
+    {"name": "Stack_Cookie", "pattern": "48 33 04 25", "desc": "Stack cookie"},
+    {"name": "AES_Sbox", "pattern": "63 7C 77 7B F2 6B 6F C5", "desc": "AES S-box"},
+    {"name": "SHA256_K", "pattern": "6A 09 67 E6 67 BB 67 AE", "desc": "SHA256 constant"}
+  ]
+}

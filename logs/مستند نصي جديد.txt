@@ -1,0 +1,79 @@
+==========================================================
+  BUILDING
+============================================================
+
+  This takes 5-15 minutes...
+
+
+Build exit code: 1
+  [X] BUILD FAILED
+
+  Last 30 lines of build log:
+  --------------------------------------------------------
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\__main__.py", line 215, in run
+    run_build(pyi_config, spec_file, **vars(args))
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\__main__.py", line 70, in run_build
+    PyInstaller.building.build_main.main(pyi_config, spec_file, **kwargs)
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\building\build_main.py", line 1275, in main
+    build(specfile, distpath, workpath, clean_build)
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\building\build_main.py", line 1213, in build
+    exec(code, spec_namespace)
+  File "C:\Users\PC\Desktop\ff\UIT\DXG\DXG.spec", line 45, in <module>
+    coll = COLLECT(
+           ^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\building\api.py", line 1150, in __init__
+    self.__postinit__()
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\building\datastruct.py", line 184, in __postinit__
+    self.assemble()
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\building\api.py", line 1162, in assemble
+    _make_clean_directory(self.name)
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\building\utils.py", line 395, in _make_clean_directory
+    _rmtree(path)
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\site-packages\PyInstaller\building\utils.py", line 420, in _rmtree
+    shutil.rmtree(path)
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\PC\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\PC\\Desktop\\ff\\UIT\\DXG\\dist\\DXG'
+Build exit code: 1
+  --------------------------------------------------------
+
+============================================================
+  RUNNING
+============================================================
+
+  Running: C:\Users\PC\Desktop\ff\UIT\DXG\DXG.exe
+
+
+  Exit code: -1
+
+  --- OUTPUT ---
+
+  --- ERRORS ---
+[PYI-1124:ERROR] Failed to load Python DLL 'C:\Users\PC\Desktop\ff\UIT\DXG\_internal\python312.dll'.
+LoadLibrary: The specified module could not be found.
+
+
+  Opening ERROR_LOG.TXT...
+
+============================================================
+  DONE
+============================================================
+
+  Logs saved in: C:\Users\PC\Desktop\ff\UIT\DXG\DIAGNOSTICS
+    ENVIRONMENT.TXT
+    BUILD.TXT
+    RUN.TXT
+    ERRORS.TXT
+
+  Copies in root:
+    RUN_LOG.TXT
+    ERROR_LOG.TXT
+
+  This window stays OPEN.
+
+Press any key to continue . . .

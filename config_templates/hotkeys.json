@@ -1,0 +1,21 @@
+{
+    "Ctrl+P": "pick_process",
+    "Ctrl+L": "launch_game",
+    "Ctrl+S": "save_session",
+    "Ctrl+E": "export_report",
+    "Ctrl+F": "deep_search",
+    "Ctrl+H": "hex_view",
+    "Ctrl+D": "disassemble",
+    "Ctrl+G": "graph_view",
+    "Ctrl+Q": "quit",
+    "F5": "decompile",
+    "F7": "run_script",
+    "F9": "set_breakpoint",
+    "F10": "step_over",
+    "F11": "step_into",
+    "F12": "pause_execution",
+    "Shift+F5": "stop_debugger",
+    "Ctrl+Shift+H": "hook_all",
+    "Ctrl+Shift+V": "vuln_scan",
+    "Ctrl+Shift+Q": "quantum_dashboard"
+}

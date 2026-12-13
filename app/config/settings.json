@@ -1,0 +1,70 @@
+{
+    "version": "13.0.0",
+    "theme": "ida_dark",
+    "language": "en",
+    "first_run": true,
+
+    "startup": {
+        "auto_save_session": true,
+        "auto_save_interval": 60,
+        "check_updates": false,
+        "show_welcome": true,
+        "restore_last_session": true
+    },
+
+    "analysis": {
+        "max_region_size": 67108864,
+        "max_regions": 200,
+        "deep_search_max_results": 500,
+        "auto_scan_on_attach": true,
+        "auto_rtti_extraction": true,
+        "auto_rtti_naming": true
+    },
+
+    "frida": {
+        "auto_start_server": true,
+        "server_path": "app/frida/frida-server.exe",
+        "default_timeout": 30,
+        "auto_hook_on_launch": true
+    },
+
+    "decompiler": {
+        "preferred": "ghidra",
+        "ghidra_path": "app/ghidra",
+        "retdec_path": "app/retdec",
+        "auto_clean": true,
+        "max_functions": 5000
+    },
+
+    "output": {
+        "auto_export_on_exit": true,
+        "save_hex_dumps": true,
+        "save_disasm": true,
+        "save_decompiled": true,
+        "compress_output": false
+    },
+
+    "ui": {
+        "show_toolbar": true,
+        "show_status_bar": true,
+        "show_command_bar": true,
+        "font_size": 10,
+        "panel_layout": "default",
+        "window_width": 1400,
+        "window_height": 900,
+        "remember_window": true
+    },
+
+    "safety": {
+        "confirm_before_inject": true,
+        "confirm_before_patch": true,
+        "backup_before_patch": true,
+        "warn_online_games": true
+    },
+
+    "privacy": {
+        "send_telemetry": false,
+        "log_to_file": true,
+        "log_level": "info"
+    }
+}

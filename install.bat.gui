@@ -1,0 +1,9 @@
+
+:: GUI packages verification
+echo ═══ GUI verification ═══
+python -c "import customtkinter; print('  OK customtkinter')" 2>nul || (
+    echo   Installing customtkinter from wheels...
+    for %%f in (wheels\customtkinter-*.whl) do python -m pip install --no-index --no-deps --quiet "%%f"
+)
+python -c "import PIL; print('  OK pillow')" 2>nul || echo   X pillow
+python -c "import darkdetect; print('  OK darkdetect')" 2>nul || echo   X darkdetect

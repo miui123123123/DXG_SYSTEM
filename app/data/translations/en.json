@@ -1,0 +1,14 @@
+{
+  "app_name": "GameReaper DXG",
+  "menu_file": "File", "menu_edit": "Edit", "menu_analysis": "Analysis",
+  "menu_frida": "Frida", "menu_decompiler": "Decompiler", "menu_tools": "Tools",
+  "menu_quantum": "Quantum", "menu_view": "View", "menu_help": "Help",
+  "action_pick": "Pick Process", "action_launch": "Launch Game",
+  "action_attach": "Attach by PID", "action_save": "Save Session",
+  "action_export": "Export Report", "action_exit": "Exit",
+  "panel_functions": "Functions", "panel_disasm": "Disassembly",
+  "panel_hex": "Hex View", "panel_decompiled": "Decompiled",
+  "panel_strings": "Strings", "panel_symbols": "Symbols",
+  "status_ready": "Ready", "status_no_target": "No target",
+  "status_attached": "Attached", "status_launched": "Launched"
+}

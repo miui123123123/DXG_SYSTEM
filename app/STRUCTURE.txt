@@ -1,0 +1,25 @@
+DXG App Folder Structure
+========================
+
+config/         - Settings (settings.json, theme.json, hotkeys.json)
+data/
+  signatures/
+    yara/       - YARA rules (*.yar)
+    flirt/      - FLIRT signatures (*.pat)
+  patterns/     - Hex patterns (*.json)
+  translations/ - Languages (ar.json, en.json)
+  themes/       - Icons, logos
+frida/
+  frida-server.exe  <- YOU MUST DOWNLOAD THIS
+  scripts/      - Frida JS hooks
+ghidra/         - Ghidra installation (optional)
+retdec/         - RetDec installation (optional)
+extensions/     - User Python extensions
+output/
+  reports/      - JSON reports
+  decompiled/   - Decompiled C files
+  sessions/     - Session history
+  dumps/        - Memory dumps
+  exports/      - Final exports
+logs/           - Application logs
+cache/          - Temporary cache

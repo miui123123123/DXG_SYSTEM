@@ -1,0 +1,23 @@
+═══════════════════════════════════════════════════════════
+  How to get frida-server.exe (REQUIRED)
+═══════════════════════════════════════════════════════════
+
+1. Open this link in your browser:
+   https://github.com/frida/frida/releases/latest
+
+2. Find the file (scroll down to Assets):
+   frida-server-X.X.X-windows-x86_64.exe.xz
+   (where X.X.X is the version number)
+
+3. Download the .xz file
+
+4. Extract it using 7-Zip or WinRAR
+   (you'll get: frida-server-X.X.X-windows-x86_64.exe)
+
+5. Rename to: frida-server.exe
+
+6. Place in THIS folder:
+   app/frida/frida-server.exe
+
+That's it. Run run_gui.bat and it will work.
+═══════════════════════════════════════════════════════════
