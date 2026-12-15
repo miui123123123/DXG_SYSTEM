@@ -1,194 +1,283 @@
-<div align="center">GameReaper DXG
+<div align="center">
 
-Modular Reverse Engineering & Binary Analysis Workspace
+# GameReaper DXG
 
-<img src="assets/branding/dxg-logo.png" alt="GameReaper DXG Official Logo" width="100%">EXPLORE · ANALYZE · UNDERSTAND · BUILD
+### Python-Based Reverse Engineering & Binary Analysis Project
 
-An independent open-source development project focused on reverse engineering, binary analysis, code exploration, and developer tooling.
+<img src="assets/branding/dxg-logo.png" alt="GameReaper DXG Official Logo" width="100%">
 
-"GitHub Repository" (https://github.com/miui123123123/DXG_SYSTEM) · "Report a Bug" (https://github.com/miui123123123/DXG_SYSTEM/issues) · "Request a Feature" (https://github.com/miui123123123/DXG_SYSTEM/issues)
+**EXPLORE · ANALYZE · UNDERSTAND · BUILD**
 
-</div>---
+An independent reverse-engineering development project built with Python.
 
-About GameReaper DXG
+[Repository](https://github.com/miui123123123/DXG_SYSTEM) |
+[Issues](https://github.com/miui123123123/DXG_SYSTEM/issues) |
+[Contributions](https://github.com/miui123123123/DXG_SYSTEM/pulls)
 
-GameReaper DXG is an independently developed software project designed to bring multiple reverse-engineering and software-analysis components together in one modular workspace.
+</div>
 
-The project aims to provide an organized environment for executable inspection, binary exploration, code analysis, debugging-related workflows, and Python-based development tools.
+---
 
-Rather than focusing on a single analysis feature, DXG is structured around multiple components that can evolve independently and work together as part of a broader development environment.
+# 1. Project Overview
 
-The project is actively evolving, and community feedback and contributions are important to its future.
+GameReaper DXG is an independent software development project focused on reverse engineering, binary analysis, executable inspection, code exploration, debugging-related workflows, and developer utilities.
 
-Project Vision
+The project is primarily developed in Python and brings together a broad collection of components under one development environment.
 
-The long-term vision is to develop a flexible and extensible environment that helps developers and researchers better understand software structures and analysis workflows.
+DXG was designed around an extensive reverse-engineering vision: combining multiple analysis concepts, tools, interfaces, and development modules into a unified and extensible workspace.
 
-Our goals include:
+The project has an established codebase and a substantial amount of development work behind it. However, having a broad implementation and a complete design vision does not mean every component is finished or production-ready.
 
-- Improving binary inspection workflows.
-- Making code exploration more accessible.
-- Developing modular analysis components.
-- Improving the graphical user experience.
-- Supporting Python-based extensions.
-- Increasing maintainability and code quality.
-- Building a community around collaborative development.
+**The current codebase requires significant engineering work, debugging, testing, code review, and architectural improvements.**
 
-Main Development Areas
+This repository is being shared to encourage technical feedback, collaboration, and community-driven development.
 
-Binary Analysis
+# 2. Project Vision
 
-Components intended to support executable inspection and binary analysis.
+The goal of GameReaper DXG is to develop a modular environment that can support different stages of software analysis and reverse-engineering workflows.
 
-Code Exploration
+The long-term vision includes:
 
-Tools and interfaces for navigating and understanding program structures.
+- Executable and binary inspection.
+- Code exploration and structural analysis.
+- Disassembly-related workflows.
+- Decompiler integration and code understanding.
+- Debugging support.
+- Analysis automation.
+- Python-based development tools.
+- Extensible analysis components.
+- A unified graphical workspace.
 
-Debugging Support
+These are project development areas and goals. Their implementation, reliability, and maturity must be evaluated individually.
 
-Development components related to debugging and runtime analysis workflows.
+# 3. Development Areas
 
-Code Understanding
+## Binary Analysis
 
-Experimental and evolving components focused on extracting useful information from program structures.
+Components intended to support executable inspection and binary analysis workflows.
 
-Python Extensibility
+## Reverse Engineering
 
-Python-based development and opportunities for additional tools and integrations.
+A central project direction focused on understanding software structures, program behavior, and executable components.
 
-Graphical Interface
+## Code Understanding
 
-A unified interface intended to organize the different project components.
+Experimental and developing modules intended to organize and interpret information extracted during software analysis.
 
-Modular Architecture
+## Debugging Support
 
-A multi-component structure designed to support independent development and future improvements.
+Development components related to debugging workflows and analysis integrations.
 
-The availability and maturity of individual capabilities may vary. Refer to the source code and testing results for implementation details.
+## Graphical Interface
 
-Technology & Architecture
+A unified graphical environment intended to organize the different project components.
 
-The repository primarily contains Python source code, application resources, graphical interface components, and supporting development utilities.
+## Python Extensibility
 
-The architecture is organized into several development areas:
+Python-based modules and utilities provide a foundation for extending the project and developing additional functionality.
 
-Directory| Description
-"advanced/"| Advanced components
-"app/"| Application resources and data
-"core/"| Core application modules
-"deep_understanding/"| Code understanding components
-"export/"| Export-related modules
-"ghidra_methods/"| Ghidra-related methods
-"gui_pro/"| Graphical interface components
-"hooks/"| Hook-related components
-"quantum/"| Experimental components
-"source_engine/"| Source analysis components
-"src/"| Source code tree
-"tools/"| Supporting tools
-"ui/"| User interface components
-"utils/"| Shared utilities
+## Modular Development
 
-Installation
+The project contains multiple development areas intended to evolve independently while contributing to the overall workspace.
+
+# 4. Technology
+
+The project is primarily Python-based.
+
+The repository includes:
+
+- Python application modules.
+- Graphical interface components.
+- Analysis utilities.
+- Supporting configuration files.
+- Development scripts.
+- Experimental modules.
+- Integration-related components.
+
+See `requirements.txt` for the currently declared dependencies.
+
+# 5. Repository Structure
+
+The repository includes the following major development areas:
+
+| Directory | Description |
+|---|---|
+| `advanced/` | Advanced development components |
+| `app/` | Application resources and data |
+| `core/` | Core application modules |
+| `deep_understanding/` | Code understanding and analysis components |
+| `export/` | Export-related components |
+| `ghidra_methods/` | Ghidra-related methods |
+| `gui_pro/` | Graphical interface components |
+| `hooks/` | Hook-related components |
+| `quantum/` | Experimental development components |
+| `source_engine/` | Source analysis components |
+| `src/` | Source code tree |
+| `tools/` | Supporting utilities |
+| `ui/` | User interface components |
+| `utils/` | Shared utilities |
+
+# 6. Current Development Status
+
+## Important: Community Development Needed
+
+GameReaper DXG has a broad development concept and an established Python codebase, but it still needs substantial technical work.
+
+The project should be considered an evolving development project rather than a fully validated, production-ready reverse-engineering suite.
+
+Current priorities include:
+
+- Identifying and fixing existing bugs.
+- Reviewing Python modules for correctness.
+- Finding incomplete or experimental implementations.
+- Improving architecture and maintainability.
+- Testing individual components.
+- Verifying integrations and dependencies.
+- Improving installation and compatibility.
+- Removing outdated or unnecessary code.
+- Improving documentation.
+- Establishing reliable automated tests.
+
+We prefer honest engineering progress over unsupported claims.
+
+# 7. We Need Developers and Contributors
+
+## Help Us Improve GameReaper DXG
+
+This project began as an independent development effort. Its next stage needs collaboration.
+
+We are looking for developers, reverse-engineering enthusiasts, Python programmers, software researchers, testers, and documentation contributors who are interested in helping improve the codebase.
+
+### Areas Where We Need Help
+
+**Python Development**
+- Code review.
+- Bug fixing.
+- Refactoring.
+- Performance improvements.
+- Dependency management.
+
+**Reverse Engineering**
+- Binary analysis workflows.
+- Executable inspection.
+- Code exploration.
+- Analysis architecture.
+- Safe research integrations.
+
+**GUI Development**
+- Interface improvements.
+- User experience.
+- Stability.
+- Component organization.
+
+**Testing and Quality**
+- Reproducible bug reports.
+- Unit tests.
+- Integration tests.
+- Compatibility testing.
+- Reliability improvements.
+
+**Documentation**
+- Installation guides.
+- API documentation.
+- Architecture explanations.
+- Developer tutorials.
+
+### How to Participate
+
+You can contribute by:
+
+1. Exploring the repository.
+2. Reviewing existing modules.
+3. Reporting reproducible issues.
+4. Suggesting improvements.
+5. Helping test components.
+6. Submitting focused pull requests.
+7. Improving documentation.
+
+You do not need to rebuild the entire project to make a meaningful contribution.
+
+Every useful review, fix, test, and suggestion can help DXG become better.
+
+# 8. Development Roadmap
+
+The development roadmap is focused on engineering quality and gradual improvement.
+
+- [ ] Review the existing repository architecture.
+- [ ] Identify incomplete and unstable modules.
+- [ ] Establish a reliable Python testing workflow.
+- [ ] Fix critical runtime and syntax issues.
+- [ ] Improve code quality and maintainability.
+- [ ] Review dependencies and integrations.
+- [ ] Improve GUI stability and consistency.
+- [ ] Expand installation documentation.
+- [ ] Improve component-level testing.
+- [ ] Establish contribution guidelines.
+- [ ] Publish verified development releases.
+
+Roadmap items represent development priorities, not claims of completed functionality.
+
+# 9. Installation and Setup
 
 The repository currently includes Windows-oriented launch and build scripts.
 
-Before running the project:
+Before attempting to run the application:
 
 1. Install a compatible Python version.
-2. Review "requirements.txt".
-3. Install the declared dependencies.
+2. Review `requirements.txt`.
+3. Install the required dependencies.
 4. Review the available launch scripts.
-5. Follow the relevant setup instructions for your environment.
+5. Check the current compatibility of the components you intend to use.
 
-Installation and compatibility should be verified against the current repository version.
+Installation and runtime behavior may vary depending on the environment and the maturity of individual modules.
 
-Community Development
+# 10. Responsible Research
 
-Help Us Build GameReaper DXG
+GameReaper DXG is intended for legitimate software analysis, education, debugging, interoperability research, and authorized reverse-engineering work.
 
-This project started as an independent development effort. Its next stage is an opportunity to improve it through collaboration.
+Users are responsible for ensuring that their activities comply with applicable laws, licenses, and authorization requirements.
 
-We are looking for developers, researchers, testers, Python programmers, and people interested in reverse engineering and software analysis.
-
-Areas Where We Need Help
-
-- Python development and code review.
-- Architecture improvements.
-- Bug identification and fixing.
-- Testing and compatibility.
-- GUI development.
-- Performance improvements.
-- Documentation.
-- Analysis component development.
-- Safe integrations and developer utilities.
-
-How You Can Contribute
-
-You do not need to rewrite the entire project to make a difference.
-
-You can help by:
-
-- Reporting reproducible bugs.
-- Suggesting useful features.
-- Reviewing existing code.
-- Improving documentation.
-- Testing the application.
-- Submitting pull requests.
-- Sharing the project with other developers.
-
-Every constructive contribution helps the project improve.
-
-Development Roadmap
-
-Our development priorities include:
-
-- [ ] Improve documentation and installation instructions.
-- [ ] Establish a reliable automated testing workflow.
-- [ ] Review and improve code quality.
-- [ ] Improve GUI consistency and usability.
-- [ ] Strengthen modular architecture.
-- [ ] Expand compatibility testing.
-- [ ] Improve developer documentation.
-- [ ] Build a contributor community.
-
-Project Status
-
-GameReaper DXG is an evolving independent project.
-
-Some components may be experimental, incomplete, or require additional testing. The repository should not be considered a fully production-validated software release unless a specific release is explicitly marked and tested as such.
-
-Contributing
+# 11. Contributing Guidelines
 
 Contributions are welcome.
 
-Before submitting significant changes:
+Before submitting a pull request:
 
-1. Review the existing project structure.
-2. Check open issues.
-3. Explain the problem or proposed improvement.
-4. Keep changes focused and documented.
-5. Include testing information where possible.
+- Explain the problem being addressed.
+- Describe the proposed change.
+- Keep changes focused.
+- Include testing information.
+- Document important behavior changes.
+- Avoid introducing unrelated modifications.
 
-Please use GitHub Issues to report bugs and discuss proposed features.
+For bugs and feature proposals, use GitHub Issues.
 
-License
+# 12. Project License
 
-Please consult the repository's license file for the applicable permissions and redistribution conditions.
+Please review the repository license and third-party dependency licenses before modifying or redistributing project components.
 
-A Message to the Community
+# 13. A Message to the Community
 
-GameReaper DXG is more than a collection of source files. It is an ongoing effort to create a structured, extensible development environment for software analysis.
+GameReaper DXG represents an independent effort to build a broad Python-based reverse-engineering environment.
 
-The project has room to improve, and that is exactly why community participation matters.
+There is already a substantial development foundation and a clear direction for the project, but there is still significant work ahead.
 
-If you are interested in the idea, explore the repository, share your feedback, report issues, and help us develop the next stage.
+We are publishing the project openly to invite developers to inspect the code, challenge the architecture, identify problems, suggest improvements, and help develop a more stable and maintainable application.
 
-Built independently. Improved collaboratively.
+We are not presenting the current codebase as perfect.
 
-<div align="center">GameReaper DXG
+We are inviting the community to help make it better.
 
-EXPLORE · ANALYZE · BUILD
+**If you are interested in reverse engineering, Python development, binary analysis, or software engineering, your feedback and contributions are welcome.**
 
-Thank you for being part of the journey.
+---
+
+<div align="center">
+
+# GameReaper DXG
+
+### Built Independently. Improved Collaboratively.
+
+**EXPLORE · ANALYZE · UNDERSTAND · BUILD**
 
 </div>
