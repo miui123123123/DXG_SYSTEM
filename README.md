@@ -4,7 +4,7 @@
 
 ### Python-Based Reverse Engineering & Binary Analysis Project
 
-<img src="assets/branding/dxg-logo.png" alt="GameReaper DXG Official Logo" width="100%">
+<img src="https://raw.githubusercontent.com/miui123123123/DXG_SYSTEM/main/assets/branding/dxg-logo.png" alt="GameReaper DXG Official Logo" width="100%">
 
 **EXPLORE · ANALYZE · UNDERSTAND · BUILD**
 
